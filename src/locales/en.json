@@ -1,0 +1,83 @@
+{
+  "header": {
+    "title": "WebMatte Studio",
+    "imageStudio": "Image Studio",
+    "textLab": "Text Lab",
+    "openWorkspace": "Open Workspace"
+  },
+  "home": {
+    "title": "Batch remove bg, refine and export in one page.",
+    "desc": "Select model mode, import assets, and process uniformly. Edit edges, preview, and batch download when done.",
+    "assets": "Assets",
+    "done": "Done",
+    "queue": "Queue",
+    "addAssets": "Add Assets",
+    "addAssetsDesc": "Supports JPG, PNG, WebP. Batch import available.",
+    "selectImages": "Select Images",
+    "queued": "Queued",
+    "failed": "Failed",
+    "process": "Process",
+    "packaging": "Packaging",
+    "download": "Download",
+    "reset": "Reset All",
+    "outputTitle": "Result Gallery",
+    "outputDesc": "Processed images are kept here, supporting single edit, preview and batch download.",
+    "emptyList": "Asset list is empty",
+    "emptyDesc": "Images will appear here after adding.",
+    "status": {
+      "waiting": "Waiting for images",
+      "noImages": "No images to process",
+      "modelReady": "Model ready",
+      "inferencing": "Model inferencing",
+      "downloading": "Downloading model {progress}%",
+      "loading": "Loading {file}",
+      "processing": "Processing",
+      "batchComplete": "Batch processing complete",
+      "continueQueue": "Continuing queue"
+    },
+    "card": {
+      "queued": "Queued",
+      "processing": "Inferencing",
+      "compositing": "Compositing",
+      "done": "Done",
+      "error": "Error",
+      "download": "Download PNG",
+      "edit": "Edit",
+      "preview": "Preview"
+    }
+  },
+  "nlp": {
+    "title": "Text Workbench",
+    "desc": "Complete chat, classification, summary, translation, and Q&A in one page.",
+    "chat": "Chat",
+    "classification": "Classify",
+    "summary": "Summary",
+    "translation": "Translate",
+    "qa": "Q&A",
+    "placeholder": {
+      "chat": "Enter message",
+      "classification": "Enter text to classify, English works better",
+      "summary": "Enter long text to summarize, English works better",
+      "translation": "Enter English text to translate",
+      "qa": "Enter question",
+      "context": "Enter context"
+    },
+    "status": {
+      "ready": "Ready",
+      "preparing": "Preparing model",
+      "processing": "Processing",
+      "downloading": "Downloading model {progress}%",
+      "loading": "Loading {file}",
+      "done": "Done",
+      "failed": "Failed"
+    },
+    "thinking": "Thinking...",
+    "noContent": "No content generated",
+    "cacheHint": "Models will be downloaded to browser cache on first use.",
+    "conversation": "Conversation",
+    "run": "Run",
+    "running": "Running",
+    "clear": "Clear",
+    "welcomeMessage": "Hello, I can help you rewrite, summarize, translate, and answer questions."
+  }
+}

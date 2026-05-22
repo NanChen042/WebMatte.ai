@@ -1,0 +1,83 @@
+{
+  "header": {
+    "title": "WebMatte Studio",
+    "imageStudio": "Image Studio",
+    "textLab": "Text Lab",
+    "openWorkspace": "打开工作台"
+  },
+  "home": {
+    "title": "批量抠图、修边和导出，一页完成。",
+    "desc": "选择模型模式，导入素材，统一开始处理。完成后可以手动修边、预览透明背景，并批量打包下载。",
+    "assets": "素材",
+    "done": "完成",
+    "queue": "队列",
+    "addAssets": "添加素材",
+    "addAssetsDesc": "支持 JPG、PNG、WebP，可批量导入。",
+    "selectImages": "选择图片",
+    "queued": "待处理",
+    "failed": "失败",
+    "process": "开始处理",
+    "packaging": "打包中",
+    "download": "批量下载",
+    "reset": "清空全部",
+    "outputTitle": "结果库",
+    "outputDesc": "处理完成的图片会保留在这里，支持单张编辑、预览和批量下载。",
+    "emptyList": "素材列表为空",
+    "emptyDesc": "添加图片后会出现在这里。",
+    "status": {
+      "waiting": "等待选择图片",
+      "noImages": "没有待处理图片",
+      "modelReady": "模型已就绪",
+      "inferencing": "模型推理中",
+      "downloading": "下载模型文件 {progress}%",
+      "loading": "加载 {file}",
+      "processing": "处理中",
+      "batchComplete": "批量处理完成",
+      "continueQueue": "继续处理队列"
+    },
+    "card": {
+      "queued": "待处理",
+      "processing": "模型推理",
+      "compositing": "合成 PNG",
+      "done": "已完成",
+      "error": "失败",
+      "download": "下载 PNG",
+      "edit": "编辑",
+      "preview": "预览"
+    }
+  },
+  "nlp": {
+    "title": "文本处理工作台",
+    "desc": "在一个页面里完成对话、分类、摘要、翻译和问答。",
+    "chat": "对话",
+    "classification": "分类",
+    "summary": "摘要",
+    "translation": "翻译",
+    "qa": "问答",
+    "placeholder": {
+      "chat": "输入消息",
+      "classification": "输入需要分类的文本，英文效果更稳定",
+      "summary": "输入需要摘要的长文本，英文效果更稳定",
+      "translation": "输入需要翻译的英文文本",
+      "qa": "输入问题",
+      "context": "输入上下文"
+    },
+    "status": {
+      "ready": "就绪",
+      "preparing": "准备模型",
+      "processing": "处理中",
+      "downloading": "下载模型 {progress}%",
+      "loading": "加载 {file}",
+      "done": "完成",
+      "failed": "失败"
+    },
+    "thinking": "思考中...",
+    "noContent": "没有生成内容",
+    "cacheHint": "首次使用会下载对应模型到浏览器缓存。",
+    "conversation": "对话历史",
+    "run": "运行",
+    "running": "运行中",
+    "clear": "清空",
+    "welcomeMessage": "你好，我可以帮你改写、总结、翻译和回答问题。"
+  }
+}
